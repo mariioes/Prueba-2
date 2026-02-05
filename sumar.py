@@ -1,5 +1,5 @@
-suma = 0
+multiplicacion = 0
 for i in range(1, 100):
-    suma += i
+    multiplicacion += i
 
-print(f"La suma de los primeros 100 números es: {suma}")
+print(f"La multiplicacion de los primeros 100 números es: {multiplicacion}")
